@@ -15,8 +15,8 @@ The top level of a KnitScript document is a sequence of statements. `STMT` can b
     end
 
     pattern NAME (PARAM, …)
-       LINE
-       …
+      LINE
+      …
     end
 
 Defines a pattern named `NAME`. `LINE` can be a row, row repeat, or block.
